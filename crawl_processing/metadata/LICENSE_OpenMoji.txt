@@ -1,0 +1,5 @@
+Dataset contains images from OpenMoji.
+OpenMoji © Hochschule für Gestaltung Schwäbisch Gmünd and contributors.
+License: CC BY-SA 4.0 — see CC-BY-SA-4.0.txt for the full text.
+Source: https://github.com/hfg-gmuend/openmoji
+Attribution: “Contains artwork from OpenMoji (CC BY-SA 4.0).”

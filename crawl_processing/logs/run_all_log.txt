@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\Admin\emoji-project\scripts\run_all.py", line 211, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Admin\emoji-project\scripts\run_all.py", line 198, in main
+    build_index()
+    ~~~~~~~~~~~^^
+  File "C:\Users\Admin\emoji-project\scripts\run_all.py", line 95, in build_index
+    print(f"[OK] index.csv \u2192 {len(rows)} rows, unique \u2248 {len({r[0] for r in rows})}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 15: character maps to <undefined>
